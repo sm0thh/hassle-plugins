@@ -1,0 +1,22 @@
+{
+  "Fog": {
+    "enabled": true,
+    "intensity": 0,
+    "maxDensityDelta": 0.05,
+    "minimumDensity": 0.002,
+    "minStartDistance": 1000,
+    "referenceDistance": 12000,
+    "peakDensity": 20
+  },
+  "Distance": {
+    "enabled": true,
+    "maxLevel": 100,
+    "minRangeScale": 0.1,
+    "maxRangeScale": 1.5
+  },
+  "General": {
+    "logging": true,
+    "debugMode": false,
+    "scanIntervalMs": 4000
+  }
+}
