@@ -1,0 +1,14 @@
+/* Theme variables used by the injected HUD decorator. */
+:root {
+    --hassle-accent: #55b9ff;
+    --hassle-text: #eef6ff;
+    --hassle-font: Inter, Arial, sans-serif;
+    --hassle-panel: rgba(19, 24, 31, .82);
+}
+
+[data-hassle-hud].hassle-hud-custom {
+    background-color: var(--hassle-panel);
+    color: var(--hassle-text);
+    font-family: var(--hassle-font);
+    font-variant-numeric: tabular-nums;
+}

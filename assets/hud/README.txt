@@ -1,0 +1,1 @@
+HUD panels are loaded from a selected folder in the in-game constructor. Use numbered PNG files and an optional logo.png. See README.md for the mapping and exact steps.\n
